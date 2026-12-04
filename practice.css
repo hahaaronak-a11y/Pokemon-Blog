@@ -1,0 +1,168 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #202c45;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    background-color: #e63946;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: white;
+    color: #e63946;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+
+/* SECTION STYLING */
+
+section {
+    padding: 55px 8%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* POKEMON CARDS */
+
+.pokemon-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.pokemon-card {
+    background-color: white;
+    width: 260px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.pokemon-card img {
+    width: 150px;
+}
+
+.pokemon-card h3 {
+    margin: 10px 0;
+}
+
+
+/* BLOG CARDS */
+
+.blog-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.blog-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 480px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.blog-card img {
+    width: 120px;
+}
+
+.blog-content a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    text-align: center;
+    background-color: white;
+}
+
+#about p {
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #202c45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

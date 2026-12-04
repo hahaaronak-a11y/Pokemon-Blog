@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java script</title>
+</head>
+<body>
+    <button type="button" id="btn">Click here</button>
+    <script type="text/javascript">
+        /*javascript : Js
+        Js Major Versions : ES5 & Es6
+        ES : Javascript (old name of Js)
+
+        Data types in Js :
+        -Number: Integer, Float
+        -Bigint
+        -Integers
+        -Float
+        -String
+        -Null
+        -Undefined
+        -Boolean
+        -Symbol
+        Variable Making Keywords:
+        -var    :Es5:  Redeclare & Redefine is allowed
+        -let    :ES6:  Redeclare is not allowed, but Redefine is allowed
+        -Const  :ES6:  Redeclare & Redefine is not allowed
+         */  
+
+     var a; // declare
+     a= 4; // define
+     a= 6; // redefine/ override
+     var a; //redeclare / overriding variable
+
+     let b;
+     b= 7;
+     b=10;
+
+     const PI = 3.14;
+
+     /* Data typing:
+        - Static typing (c , c++): understands by the executes in compile time.
+        - Dynamic typng(ie: js, PHP): Runs in run time.
+     */ 
+    let name = "Your Name" ; //string
+    let age = 20; //Integer
+    let status = true; //BOOLEAN 
+
+    /*JS Popup Boxes: alert(), Prompt(), Confirm()
+        alert()     : To show result/response,
+        prompt()    : To read data from user(Gives from Filed on Popup),
+        confirm()   : To ask continue or cancel the Process
+    */
+         
+        let n1, n2,op, res, decide; 
+
+        n1 = prompt("Enter first number") ;
+        n2 = prompt("Enter second number: ");
+        op = prompt("Enter operator: ");
+
+        decide = confirm("Do you want to proceed calculation?");
+
+        if(decide == true) {
+            res = eval(n1 + op + n2);
+            alert(n1 + op + n2 + "-" + res); 
+        }else{
+            alert("oops! Youo have cancelled the process.");
+        }m
+
+  </script>
+</body>
+</html>
